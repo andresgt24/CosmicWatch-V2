@@ -1,0 +1,1 @@
+Detector CosmicWatch / MunRa con Raspberry Pi Pico y MicroPython, ensamblado e integrado como proyecto didáctico en USFQ. Incluye informe original, programa, fotografías reales, archivos mecánicos MunRa y una caja CAD propia fabricada por impresión 3D. Documentación preparada para EL-BONGO Physics / WP2FabLabs.

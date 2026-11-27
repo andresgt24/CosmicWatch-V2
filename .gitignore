@@ -1,0 +1,13 @@
+# Archivos temporales y configuración local
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+~$*
+*.tmp
+.env
+.env.*
+# Los datos reales NO se ignoran automáticamente.
