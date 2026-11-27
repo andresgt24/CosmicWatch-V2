@@ -1,0 +1,25 @@
+﻿archivo_original,ruta_en_repositorio,tipo,bytes,sha256
+InformeProyectoElectrónica.pdf,docs/informes/informe_proyecto_original.pdf,Informe original aportado,1116270,a23262ee0623e6c60d70e3e1d7e2ff95be0ea4e167d6055293189356a1885e7d
+MunRa.zip,docs/fuentes/MunRa.zip,Archivo ZIP original aportado,8826515,d2197f751be7b1f6defbb91d3ee0755cd817d792d66d527c801719ab9840d059
+MunRa.zip::MunRa/Archivos Producción/Impresión/CINTA_EXTERNA_OPALINA.pdf,hardware/munra/Archivos Producción/Impresión/CINTA_EXTERNA_OPALINA.pdf,Extraído sin modificar,5244726,37c7cb9fe81601d47755604e2279f7fda1369b619f3d6f3b77d83ec508151a6e
+MunRa.zip::MunRa/Archivos Producción/Impresión/Sticker Internos QR.pdf,hardware/munra/Archivos Producción/Impresión/Sticker Internos QR.pdf,Extraído sin modificar,2793151,1c3b81a8cbad6412a9a7c8022f0c02da65d30ee909534da01d3b0487448bcfc3
+MunRa.zip::MunRa/Archivos Producción/Para corte Laser_CAJA_.pdf,hardware/munra/Archivos Producción/Para corte Laser_CAJA_.pdf,Extraído sin modificar,201990,a9d7aef8aaa0dcc2a987c54efb291298c2491f4f8823729350799c92eb56a238
+MunRa.zip::MunRa/Archivos Producción/STL_Soporte_PCB_Tornillos.STL,hardware/munra/Archivos Producción/STL_Soporte_PCB_Tornillos.STL,Extraído sin modificar,95684,a8c643f9ea65a5e461be70eb73871bead43bc50118be30bee7a5ebc4145e82f1
+MunRa.zip::MunRa/SolidWorks/Ensamblaje_CAJA.SLDASM,hardware/munra/SolidWorks/Ensamblaje_CAJA.SLDASM,Extraído sin modificar,403752,df506d86cc0ba99c342e1eff20c937f248f9840df046a5785f7c28afbcbf5c27
+MunRa.zip::MunRa/SolidWorks/PCB.SLDPRT,hardware/munra/SolidWorks/PCB.SLDPRT,Extraído sin modificar,116641,be4344778a956d593b7f9f4b3f8eed8a22e55d5c00c6eee723e6841229811dfd
+MunRa.zip::MunRa/SolidWorks/Soporte PCB_Tornillos.SLDPRT,hardware/munra/SolidWorks/Soporte PCB_Tornillos.SLDPRT,Extraído sin modificar,267847,504514642cf03db934238255cb7d80d124bf9c638c906ec6e5d0af49db5c2fde
+MunRa.zip::MunRa/SolidWorks/Tapa Laterales.SLDPRT,hardware/munra/SolidWorks/Tapa Laterales.SLDPRT,Extraído sin modificar,83125,e9854ef09a9f31ceb581db43c7e7c0fb0d5663c0dbb2db6980f9d5f34a2a0dae
+MunRa.zip::MunRa/SolidWorks/Tapa Pantalla.SLDPRT,hardware/munra/SolidWorks/Tapa Pantalla.SLDPRT,Extraído sin modificar,137965,c68eb5c5cd5c8dfad79184da8ed18694b267504e2849c4dfd5a73d6472ed0855
+MunRa.zip::MunRa/SolidWorks/Tapa Salida Puertos.SLDPRT,hardware/munra/SolidWorks/Tapa Salida Puertos.SLDPRT,Extraído sin modificar,235789,7db218f01eabd37a521a61990b6b23f54ac0659b1ae53202d236338629be9c7c
+MunRa.zip::MunRa/SolidWorks/Tapa Superior_Inferior.SLDPRT,hardware/munra/SolidWorks/Tapa Superior_Inferior.SLDPRT,Extraído sin modificar,105904,8fd5b2a908523346d195e6dae2d7fc3f84ffd1b74c314d73f63d12c2c88aa9ca
+softwaremunra.zip,docs/fuentes/softwaremunra.zip,Archivo ZIP original aportado,13708,6b295a420645156e522690987ce5f21880edec2b5f6a0323cea7e6d6058deb50
+softwaremunra.zip::detectorName.txt,firmware/micropython/detectorName.txt,Extraído sin modificar,4,25c7e17d3e9906a3ebe30c1b91b8a3fc507f4192f32ad8cfee0c68249244c747
+softwaremunra.zip::main.py,firmware/micropython/main.py,Extraído sin modificar,3123,601d385cc4d33f7d81fa6ae6ec8ee4932f457e036ef7417fe547c24446f97102
+softwaremunra.zip::functions.py,firmware/micropython/functions.py,Extraído sin modificar,22932,ff218d5670a15a5bf5a2658889cb381a1342786cdc8c68550738777946388e2c
+softwaremunra.zip::bmp280.py,firmware/micropython/bmp280.py,Extraído sin modificar,9983,905e089799732552d15ca60154b3b95c585159282855a36ec950f4d5f16ceda8
+softwaremunra.zip::ssd1306.py,firmware/micropython/ssd1306.py,Extraído sin modificar,4920,5ecd782c7652e401af8cffd9449248360eba4bb37c5ee762501110d131a6a13e
+softwaremunra.zip::sdcard.py,firmware/micropython/sdcard.py,Extraído sin modificar,8662,ec5bc1320e32adc70ddb615b3c1337747401c563d7d3a3e099abde9e5229495a
+WhatsApp Image 2026-11-27 at 6.07.16 PM (1).jpeg,media/fotos/placa_etapa_analogica.jpeg,Fotografía real aportada,154563,43ce97a3975fcf31448c6e2373caf4c8cd533f1c59d5b7336b88b927da82aa22
+WhatsApp Image 2026-11-27 at 6.07.16 PM (2).jpeg,media/fotos/detector_armado_vista_1.jpeg,Fotografía real aportada,122579,1bd11deda4f1be805860f290d8e26ee5f86cf5742a11546f1ee4f15a78611516
+WhatsApp Image 2026-11-27 at 6.07.16 PM (3).jpeg,media/fotos/detector_armado_vista_2.jpeg,Fotografía real aportada,109847,65bc96859d111da3416aad2f065ce243ef985f1364cbf51c68180c1057d65dd3
+WhatsApp Image 2026-11-27 at 6.07.16 PM (4).jpeg,media/fotos/placa_microcontrolador.jpeg,Fotografía real aportada,218893,97f6c66320047a98077940f50810a1366feab9d22fd80f8dc3ac786067f214c1
